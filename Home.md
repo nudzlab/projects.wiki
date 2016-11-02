@@ -9,3 +9,26 @@ Welcome to the projects wiki!
 * GitHub basics
 * For GitMans
 * Links
+
+# Paradigm branches
+                    +--------+
+        +-----------+ master +------+
+        |           +---+----+      |
++-------v-------+       ^           |
+| documentation |       |      +----v---+
++---------------+       |      | eprime +---+
+                        |      +--------+   |
+                        |      +--------+   |
+                        |      | egi256 |   |
+                        |      +--------+   |
+                        |      +--------+   |
+                        |      | fmri   |   |
+                        |      +--------+   |
+                        |      +--------+   |
+                        +------+ simult |   |
+                               |        |   |
+                               +--------+   |
+                               | tools  |   |
+                               |        |   |
+                               +--------+   v
+
