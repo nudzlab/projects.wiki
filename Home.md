@@ -1,3 +1,6 @@
+# Paradigm developement
+![](http://www.nudz.cz/img/logo_en.png)
+<br>
 Welcome to the projects wiki!
 
 ## Outline
@@ -6,4 +9,3 @@ Welcome to the projects wiki!
 * GitHub basics
 * For GitMans
 * Links
-
