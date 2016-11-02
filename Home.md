@@ -11,6 +11,7 @@ Welcome to the projects wiki!
 * Links
 
 # Paradigm branches
+```
                     +--------+
         +-----------+ master +------+
         |           +---+----+      |
@@ -32,3 +33,4 @@ Welcome to the projects wiki!
                                |        |   |
                                +--------+   v
 
+```
