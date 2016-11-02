@@ -3,6 +3,7 @@
 ## Outline
 * Project priorities
 * E-Prime basics
+* [E-Prime tutorial](https://www.gitbook.com/book/nudzlab/e-prime-tutorial/)
 * GitHub basics
 * [For GitMans](For GitMans)
 * Links
