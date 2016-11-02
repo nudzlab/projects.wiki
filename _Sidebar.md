@@ -1,0 +1,1 @@
+![](http://www.nudz.cz/img/logo_en.png)
