@@ -4,7 +4,7 @@
 * Project priorities
 * E-Prime basics
 * GitHub basics
-* For GitMans
+* [https://github.com/nudzlab/projects/wiki/For-Gitmans](For GitMans)
 * Links
 
 # Paradigm branches
