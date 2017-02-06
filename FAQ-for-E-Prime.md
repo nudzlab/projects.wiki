@@ -1,0 +1,2 @@
+# E-Prime won't recognize any of my keyboard or mouse repsonses from SlideObject.
+It is some kind of bug. All you need to do is to set in Duration tab a Prerelease variable to zero. And then (just to be sure) check if you log SlideObject.RESP in Logging tab (it shouldn't be the case, but to be sure).
