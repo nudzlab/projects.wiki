@@ -1,8 +1,7 @@
 # Paradigm developement
 
 ## Outline
-* Project priorities
-* E-Prime basics
+* [Project priorities](https://github.com/nudzlab/projects/projects/1)
 * [E-Prime tutorial](https://www.gitbook.com/book/nudzlab/e-prime-tutorial/)
 * GitHub basics
 * [For GitMans](For GitMans)
