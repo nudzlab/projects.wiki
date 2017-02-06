@@ -7,6 +7,7 @@
 * GitHub basics
 * [For GitMans](For GitMans)
 * Links
+* FAQ for E-Prime
 
 # Paradigm branches
 ```
