@@ -6,7 +6,7 @@
 * GitHub basics
 * [For GitMans](For GitMans)
 * Links
-* FAQ for E-Prime
+* [FAQ for E-Prime](https://github.com/nudzlab/projects/wiki/FAQ-for-E-Prime)
 
 # Paradigm branches
 ```
